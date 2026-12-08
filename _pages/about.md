@@ -1,23 +1,21 @@
 ---
-layout: about
+layout: default
 title: プロフィール
 permalink: /
-subtitle: かとう のりひろ · Norihiro Kato
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false
-selected_papers: false
-social: false
-announcements:
-  enabled: false
-latest_posts:
-  enabled: false
 ---
 
-**研究経歴・業績概要**
+<link rel="stylesheet" href="{{ '/assets/css/research-site.css' | relative_url | bust_file_cache }}">
 
-慶應義塾大学大学院 理工学研究科 人間・社会システム情報科学専攻 在学中
+<article class="research-profile" markdown="1">
+<header class="profile-intro" markdown="0">
+  <img class="profile-portrait" src="{{ '/assets/img/prof_pic.jpg' | relative_url | bust_file_cache }}" width="200" height="200" alt="加藤徳啓の顔写真">
+  <div class="profile-identity">
+    <p class="profile-summary">研究経歴・業績概要</p>
+    <h1>{{ site.title }}</h1>
+    <p class="profile-reading">かとう のりひろ · Norihiro Kato</p>
+  </div>
+  <p class="profile-affiliation">慶應義塾大学大学院 理工学研究科 人間・社会システム情報科学専攻 在学中</p>
+</header>
 
 ## 研究分野・研究テーマ
 
@@ -44,3 +42,5 @@ latest_posts:
 | 2023年5月 | 国立高等専門学校機構 学生表彰                        |
 
 [研究業績]({{ '/publications/' | relative_url }})
+
+</article>

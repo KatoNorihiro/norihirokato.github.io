@@ -6,6 +6,8 @@ nav: true
 nav_order: 2
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/research-site.css' | relative_url | bust_file_cache }}">
+
 ## 国際会議論文・発表（査読あり）
 
 **[1] [Computational Analysis of Audio Recordings of Piano Performance for Automatic Evaluation](https://doi.org/10.1007/978-3-031-42682-7_46)**  
