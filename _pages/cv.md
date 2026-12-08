@@ -1,12 +1,31 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
-title: CV
+title: 経歴・受賞歴
+description: 2026年10月現在
 nav: true
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+nav_order: 1
 ---
+
+## 学歴・学位
+
+| 年月      | 学歴・学位                                                                      |
+| --------- | ------------------------------------------------------------------------------- |
+| 2022年3月 | 釧路工業高等専門学校 創造工学科 卒業                                            |
+| 2024年3月 | 釧路工業高等専門学校 専攻科 電子情報システム工学専攻 修了、学士（工学）取得     |
+| 2026年3月 | 北海道大学大学院 情報科学院 情報科学専攻 修士課程 修了、修士（情報科学）取得    |
+| 2026年4月 | 慶應義塾大学大学院 理工学研究科 人間・社会システム情報科学専攻 入学、現在在学中 |
+
+## 職歴
+
+**2026年6月～現在**　東京大学大学院 情報理工学系研究科 技術補佐員
+
+## 受賞歴
+
+| 年月      | 賞名                                                 |
+| --------- | ---------------------------------------------------- |
+| 2022年9月 | 第21回情報科学技術フォーラム 学生奨励賞              |
+| 2022年9月 | 第21回情報科学技術フォーラム FITヤングリサーチャー賞 |
+| 2023年2月 | 釧路高専特別賞                                       |
+| 2023年3月 | 情報処理学会第85回全国大会 学生奨励賞                |
+| 2023年5月 | 国立高等専門学校機構 学生表彰                        |
