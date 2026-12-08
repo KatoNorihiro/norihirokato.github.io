@@ -2,7 +2,6 @@
 layout: page
 permalink: /publications/
 title: 研究業績
-description: 2026年10月現在
 nav: true
 nav_order: 2
 ---

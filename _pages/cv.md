@@ -2,7 +2,6 @@
 layout: page
 permalink: /cv/
 title: 経歴・受賞歴
-description: 2026年10月現在
 nav: true
 nav_order: 1
 ---
