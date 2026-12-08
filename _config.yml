@@ -7,11 +7,11 @@ first_name: Norihiro
 middle_name:
 last_name: Kato
 contact_note:
-description: 加藤徳啓の研究経歴・業績概要。音声・音楽情報処理、機械学習、音声合成に関する研究を紹介します。
+description: 加藤徳啓の研究経歴・業績概要。専門分野は音声・音楽情報処理です。
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: 加藤徳啓, Norihiro Kato, 音声・音楽情報処理, 機械学習, 音声合成
+keywords: 加藤徳啓, Norihiro Kato, 音声・音楽情報処理
 lang: ja
 icon: 🎵
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
