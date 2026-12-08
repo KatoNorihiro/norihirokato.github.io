@@ -14,7 +14,10 @@ permalink: /
     <h1>{{ site.title }}</h1>
     <p class="profile-reading">かとう のりひろ · Norihiro Kato</p>
   </div>
-  <p class="profile-affiliation">慶應義塾大学大学院 理工学研究科 人間・社会システム情報科学専攻 在学中</p>
+  <div class="profile-affiliation">
+    <p>慶應義塾大学大学院 理工学研究科 人間・社会システム情報科学専攻 在学中</p>
+    <p>連絡先　<a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a></p>
+  </div>
 </header>
 
 ## 研究分野・研究テーマ
